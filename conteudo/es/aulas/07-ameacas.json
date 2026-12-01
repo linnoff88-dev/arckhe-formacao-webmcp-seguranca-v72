@@ -128,7 +128,7 @@
         {
           "rot": "Terminal · ruim",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/ameacas.mjs catalogos/ruim.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/ameacas.mjs catalogos/ruim.mjs; echo \"saída: $?\""
         },
         {
           "rot": "Archivo · kit/catalogos/ruim.mjs",
@@ -154,7 +154,7 @@
         {
           "rot": "Terminal · bom",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/ameacas.mjs catalogos/bom.mjs; echo \"saída: $?\"\nnode scripts/ameacas.mjs pagina/ferramentas.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/ameacas.mjs catalogos/bom.mjs; echo \"saída: $?\"\nnode scripts/ameacas.mjs pagina/ferramentas.mjs; echo \"saída: $?\""
         },
         {
           "rot": "Archivo · kit/catalogos/bom.mjs",
@@ -180,7 +180,7 @@
         {
           "rot": "Terminal · ficha",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-seguranca; mkdir -p $E\ncp modelos/ficha-ameacas.md $E/minha-ficha.md\nnode scripts/ficha.mjs $E/minha-ficha.md | tail -1; echo \"saída: ${PIPESTATUS[0]}\"\nnode scripts/ficha.mjs modelos/ficha-exemplo.md; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-seguranca; mkdir -p $E\ncp modelos/ficha-ameacas.md $E/minha-ficha.md\nnode scripts/ficha.mjs $E/minha-ficha.md | tail -1; echo \"saída: ${PIPESTATUS[0]}\"\nnode scripts/ficha.mjs modelos/ficha-exemplo.md; echo \"saída: $?\""
         },
         {
           "rot": "Archivo · kit/modelos/ficha-ameacas.md",
@@ -309,11 +309,11 @@
         },
         {
           "t": "Curso 2: diseñar el catálogo (una intención por tool)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
         },
         {
           "t": "Formación LOOP-R: auditoría de seguridad del loop",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
         }
       ]
     }

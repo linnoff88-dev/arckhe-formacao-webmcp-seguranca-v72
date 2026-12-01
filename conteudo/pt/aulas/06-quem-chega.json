@@ -79,7 +79,7 @@
         {
           "rot": "Terminal · vetor",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/wba.mjs vetor; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/wba.mjs vetor; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -100,7 +100,7 @@
         {
           "rot": "Terminal · demo",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/wba.mjs demo; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/wba.mjs demo; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -262,7 +262,7 @@
         },
         {
           "t": "Curso 0: quem está chegando (o conceito)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
         }
       ]
     }

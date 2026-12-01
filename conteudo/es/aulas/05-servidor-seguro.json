@@ -80,7 +80,7 @@
         {
           "rot": "Terminal · débil",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/atacar-mcp.mjs fraco; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/atacar-mcp.mjs fraco; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -101,7 +101,7 @@
         {
           "rot": "Terminal · seguro",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/atacar-mcp.mjs seguro; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/atacar-mcp.mjs seguro; echo \"saída: $?\""
         },
         {
           "rot": "Archivo · kit/mcp/servidor.mjs",
@@ -157,7 +157,7 @@
         {
           "rot": "Terminal · secretos",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/segredos.mjs .; echo \"saída: $?\"\nE=${TMPDIR:-/tmp}/ensaio-seguranca/vazou; mkdir -p $E\nprintf \"export const API_KEY = '%s';\\n\" $(openssl rand -hex 16) > $E/config.mjs\nnode scripts/segredos.mjs $E; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/segredos.mjs .; echo \"saída: $?\"\nE=${TMPDIR:-/tmp}/ensaio-seguranca/vazou; mkdir -p $E\nprintf \"export const API_KEY = '%s';\\n\" $(openssl rand -hex 16) > $E/config.mjs\nnode scripts/segredos.mjs $E; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -289,7 +289,7 @@
         },
         {
           "t": "Curso 1: autorización con OAuth (el lado de la construcción)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
         }
       ]
     }

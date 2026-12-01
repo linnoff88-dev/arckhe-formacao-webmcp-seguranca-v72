@@ -85,7 +85,7 @@
         {
           "rot": "Terminal · auditar",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/auditar.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/auditar.mjs; echo \"saída: $?\""
         },
         {
           "rot": "Archivo · kit/scripts/auditar.mjs",
@@ -111,7 +111,7 @@
         {
           "rot": "Terminal · rotura",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nprintf \"export const TOKEN = '%s';\\n\" $(openssl rand -hex 16) > pagina/config-esquecida.mjs\nnode scripts/auditar.mjs | tail -2; echo \"saída: ${PIPESTATUS[0]}\"\nrm pagina/config-esquecida.mjs"
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nprintf \"export const TOKEN = '%s';\\n\" $(openssl rand -hex 16) > pagina/config-esquecida.mjs\nnode scripts/auditar.mjs | tail -2; echo \"saída: ${PIPESTATUS[0]}\"\nrm pagina/config-esquecida.mjs"
         }
       ],
       "saida": {
@@ -363,15 +363,15 @@
       "links": [
         {
           "t": "Siguiente: curso 5 · Expert — el sitio listo para agentes en producción",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
         },
         {
           "t": "Formación LOOP-R: auditoría de seguridad del loop",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
         },
         {
           "t": "Formación LOOP-R: evals y verificación a fondo",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
         },
         {
           "t": "MCP 2026-07-28: Security Best Practices",

@@ -108,7 +108,7 @@
         {
           "rot": "Terminal · checar depois",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/checar.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/checar.mjs; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -232,11 +232,11 @@
         },
         {
           "t": "Curso 1: confirmaçêo no meio da chamada no MCP (MRTR)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
         },
         {
           "t": "Formaçêo LOOP-R: irreversível pede humano",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
         }
       ]
     }

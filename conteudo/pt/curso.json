@@ -1,7 +1,7 @@
 {
   "id": "formacao-webmcp-seguranca-v72",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
   "nome": "Segurança e confiança entre site e agente",
   "sub": "Formaçêo WebMCP · curso 4",
   "volta": {
@@ -13,7 +13,7 @@
     "t": "Curso 4 de 6",
     "texto": "O lado da ameaça: prompt injection, confirmaçêo, exposiçêo, servidor MCP e identidade do bot. O kit roda sem custo e sem chave.",
     "link": "Abrir a pasta kit/ no GitHub",
-    "href": "https://github.com/linnoff88-dev/formacao-webmcp-seguranca-v72/tree/main/kit"
+    "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-seguranca-v72/tree/main/kit"
   },
   "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://eventos.ARCKHÉ.pro/webmcp/\">eventos.ARCKHÉ.pro/webmcp</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · kit testado em 19/10/2026 (Chromium 156 com a flag de teste do WebMCP, SDK MCP 2.3.1)",
   "videos": {},

@@ -96,7 +96,7 @@ Baseline dos repos de fonte (nêo alterados), 19/10/2026: webmcp-1-formacao eb03
 | 7 | ameacas | Modelagem de ameaças de uma ferramenta | modelar as ameaças de cada ferramenta com as categorias da spec e passar o catálogo num linter que acha envenenamento, excesso de parâmetros e efeito escondido. | ferramenta → 7 categorias (§6.3) → controle → teste | `node scripts/ameacas.mjs catalogos/ruim.mjs` → `6 achados · saída: 1`; o seu → `0 achados`; `node scripts/ficha.mjs <sua-ficha>` → `7/7 categorias com controle` |
 | 8 | auditoria | Auditoria de segurança do seu site e servidor | rodar a auditoria completa (página, exposiçêo, servidor, segredos, catálogo), ver uma quebra ser pega e sair com o plano datado de revisêo. | mapa 4 degraus + gerador | `node scripts/auditar.mjs` → `AUDITORIA: 6/6 ok · saída: 0`; com um segredo plantado → `5/6` e saída 1 |
 
-Quiz: 3–5 perguntas por aula; certa variando entre A/B/C/D e **nunca** a opçêo mais longa. Links da aula 8: curso seguinte `https://linnoff88-dev.github.io/ (ainda nêo publicado em 19/10/2026); tríade letal → `https://linnoff88-dev.github.io/ injeçêo reproduzida com agente falso → `…/aulas/injecao/`; evals → `loop-r-eng-verificacao-v72`.
+Quiz: 3–5 perguntas por aula; certa variando entre A/B/C/D e **nunca** a opçêo mais longa. Links da aula 8: curso seguinte `https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/ (ainda nêo publicado em 19/10/2026); tríade letal → `https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/ injeçêo reproduzida com agente falso → `…/aulas/injecao/`; evals → `loop-r-eng-verificacao-v72`.
 
 ## Desvios do CURRICULO (com motivo)
 - Títulos levemente encurtados para caber no menu (mesma ordem e mesmo tema das 8 aulas).

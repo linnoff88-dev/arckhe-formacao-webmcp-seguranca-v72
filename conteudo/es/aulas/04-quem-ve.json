@@ -73,7 +73,7 @@
         {
           "rot": "Terminal · exposición",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/exposicao.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/exposicao.mjs; echo \"saída: $?\""
         },
         {
           "rot": "Archivo · kit/exposicao/filho.html",
@@ -129,7 +129,7 @@
         {
           "rot": "Terminal · encabezado",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-seguranca-v72/kit\nnode scripts/servir.mjs & P=$!\nuntil curl -s -o /dev/null http://127.0.0.1:8742/; do sleep 0.3; done\ncurl -sI http://127.0.0.1:8742/privacidade.html | grep -i '^permissions-policy'\ncurl -sI http://127.0.0.1:8742/ | grep -ci '^permissions-policy'\nkill $P; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-seguranca-v72/kit\nnode scripts/servir.mjs & P=$!\nuntil curl -s -o /dev/null http://127.0.0.1:8742/; do sleep 0.3; done\ncurl -sI http://127.0.0.1:8742/privacidade.html | grep -i '^permissions-policy'\ncurl -sI http://127.0.0.1:8742/ | grep -ci '^permissions-policy'\nkill $P; echo \"saída: $?\""
         },
         {
           "rot": "Modelo · nginx",
@@ -272,7 +272,7 @@
         },
         {
           "t": "Curso 3: el agente que consume WebMCP (lado del agente)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-seguranca-v72/
         }
       ]
     }
